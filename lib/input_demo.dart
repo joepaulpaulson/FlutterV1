@@ -29,7 +29,9 @@ class _ExpenseInputFormState extends State<ExpenseInputForm> {
     final amount = double.tryParse(_amountController.text.trim());
     final category = _categoryController.text.trim();
     if (title.isEmpty || amount == null || amount <= 0 || category.isEmpty) {
-      setState(() => _errorText = 'Enter a title, positive amount, and category.');
+      setState(
+        () => _errorText = 'Enter a title, positive amount, and category.',
+      );
       return;
     }
     setState(() => _errorText = null);
